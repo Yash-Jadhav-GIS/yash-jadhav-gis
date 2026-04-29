@@ -1,13 +1,8 @@
 <div align="center">
 
-```
-██╗   ██╗ █████╗ ███████╗██╗  ██╗    ██╗ █████╗ ██████╗ ██╗  ██╗ █████╗ ██╗   ██╗
-╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║    ██║██╔══██╗██╔══██╗██║  ██║██╔══██╗██║   ██║
- ╚████╔╝ ███████║███████╗███████║    ██║███████║██║  ██║███████║███████║██║   ██║
-  ╚██╔╝  ██╔══██║╚════██║██╔══██║    ██║██╔══██║██║  ██║██╔══██║██╔══██║╚██╗ ██╔╝
-   ██║   ██║  ██║███████║██║  ██║    ██║██║  ██║██████╔╝██║  ██║██║  ██║ ╚████╔╝ 
-   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝   ╚═╝╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝  ╚═══╝ 
-```
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=25D366&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Yash+Jadhav;Agentic+AI+Engineer;LLM+%7C+RAG+%7C+Multi-Agent+Systems;Building+AI+that+acts." alt="Typing SVG" />
+</div>
 
 ### `Agentic AI Engineer` · `LLM Systems` · `Multi-Agent Workflows` · `Geospatial ML`
 
