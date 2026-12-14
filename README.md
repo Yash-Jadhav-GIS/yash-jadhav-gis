@@ -1,113 +1,83 @@
 <div align="center">
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=25D366&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Yash+Jadhav;Agentic+AI+Engineer;LLM+%7C+RAG+%7C+Multi-Agent+Systems;Building+AI+that+acts." alt="Typing SVG" />
-</div>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=7F77DD&center=true&vCenter=true&width=600&lines=Yash+Jadhav;AI%2FML+Engineer;Generative+AI+%7C+Agentic+AI;I+build+agents+that+do+real+work." alt="Yash Jadhav, AI/ML Engineer" />
 
-### `Agentic AI Engineer` · `LLM Systems` · `Multi-Agent Workflows` · `Geospatial ML`
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yash-jadhav-931931205)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-jadhav-931931205/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://yash-jadhav-gis.github.io/Portfolio/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashjadhav0304@gmail.com)
-[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-25D366?style=for-the-badge&logo=checkmarx&logoColor=white)](#)
 
 </div>
 
 ---
 
-## `> whoami`
+<p align="right"><kbd>🧑 Who is Yash?</kbd></p>
 
-```python
-yash = {
-    "role"        : "Agentic AI Engineer",
-    "location"    : "Nagpur, India 🇮🇳",
-    "company"     : "NielsenIQ",
-    "education"   : ["IIT Roorkee — GenAI & Agentic AI", 
-                     "MSc Geoinformatics — Pune University"],
-    "focus"       : ["Multi-Agent Systems", "RAG Pipelines", 
-                     "LLM Orchestration", "Geospatial ML"],
-    "available"   : True
-}
-```
+> 🤖 An **AI/ML Engineer** at **MarketEngine.ai** in Pune, building LLM agents with LangGraph. Background in GIS automation. Open to hybrid and remote.
 
-> I build AI systems that don't just respond — **they act.**
+<p align="right"><kbd>🧑 What does he do at work?</kbd></p>
 
----
+> 🤖 `tool_call: get_experience()`
+>
+> - Built a **Reddit lead-generation agent** (LangGraph + Airflow) that emails each business its top 2 leads
+> - Automated **reply generation and posting** for relevant Reddit posts
+> - Moved prompts into a **database-backed library**, so updates need no redeploy
+> - Added **session tracking** for agent usage, completion and drop-off
+> - Built **FastAPI** services and CI/CD with GitHub Actions and Docker
 
-## `> tech_stack`
+<p align="right"><kbd>🧑 What has he built?</kbd></p>
 
-**🤖 Agentic AI & LLM**
+> 🤖 `tool_call: get_projects()`
 
+| Project | Result | Stack |
+|---|---|---|
+| 🧠 [**Marketing Assistant LLM**](https://lnkd.in/p/dSHjdWaz) | Quiz score 4/10 → 9/10, 8/8 prompt-injection tests passed | `Qwen2.5-3B` `Unsloth` `QLoRA` |
+| 🏋️ [**Fitness & Diet Multi-Agent Planner**](https://yash-jadhav-gis-mas-fitness-and-diet-mas-fitness-dietapp-a0h1hz.streamlit.app/) | 4 agents, full 3-month plan in ~40–60s | `LangGraph` `Groq` `FastAPI` |
+| 🗺️ [**GeoAI Assistant**](https://github.com/Yash-Jadhav-GIS/GeoAI-Assistant) | Ask map data questions in plain language | `Ollama` `GeoPandas` `Streamlit` |
+
+<p align="right"><kbd>🧑 What are his AI skills?</kbd></p>
+
+> 🤖 `tool_call: get_skills()`
+
+**Agents and LLMs**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=flat-square&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=flat-square&logoColor=white)
-![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-8B5CF6?style=flat-square&logoColor=white)
+![Multi-Agent](https://img.shields.io/badge/Multi--Agent_Systems-534AB7?style=flat-square)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-534AB7?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-8B5CF6?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-8B5CF6?style=flat-square)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)
 
-**🐍 Core Stack**
+**Fine-tuning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Unsloth](https://img.shields.io/badge/Unsloth-1D9E75?style=flat-square)
+![QLoRA](https://img.shields.io/badge/QLoRA-1D9E75?style=flat-square)
+![PEFT](https://img.shields.io/badge/PEFT-1D9E75?style=flat-square)
+![TRL](https://img.shields.io/badge/TRL-1D9E75?style=flat-square)
+
+**Backend and data**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-**🗺️ Geospatial**
+**Geospatial**
 
-![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logoColor=white)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
-![Rasterio](https://img.shields.io/badge/Rasterio-2C5F2E?style=flat-square&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square)
+![PyQGIS](https://img.shields.io/badge/PyQGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+![Rasterio](https://img.shields.io/badge/Rasterio-2C5F2E?style=flat-square)
 ![ArcGIS](https://img.shields.io/badge/ArcGIS_Pro-2C7BB6?style=flat-square&logo=esri&logoColor=white)
 
----
+<p align="right"><kbd>🧑 What is he building now?</kbd></p>
 
-## `> featured_projects`
+> 🤖 **KidsKatha**, a video gallery app for kids. The phase 1 prototype is complete, and AI animated video creation is planned.
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| 🤖 **WhatsApp AI Agent** | Control your laptop remotely via WhatsApp — local LLM, zero cloud costs | `Ollama` `OpenClaw` `Python` |
-| 🏋️ **MAS Fitness & Diet Planner** | Multi-agent system for personalized health planning using RAG | `LangGraph` `CrewAI` `RAG` |
-| 🛰️ **Satellite Image Classifier** | Land use classification using RF, SVM, XGBoost on satellite imagery | `Scikit-Learn` `Rasterio` `GeoPandas` |
-| 🗺️ **GIS Automation Pipeline** | Geospatial workflow automation reducing manual effort by ~60% | `PyQGIS` `GeoPandas` `Python` |
+<p align="right"><kbd>🧑 How do I reach him?</kbd></p>
 
----
-
-## `> impact`
-
-```
-📦  Projects Built         →   10+
-👨‍🏫  Professionals Trained  →   30+
-🎓  Cohorts Delivered      →   4
-✅  Workplace Impact       →   80%+ applied skills within 1 month
-⚡  GIS Efficiency Gain    →   ~60% reduction in manual effort
-```
-
----
-
-## `> currently_building`
-
-```bash
-$ ls ./in-progress/
-
-├── autonomous-agents/        # Real-world task execution agents
-├── mas-fitness-planner/      # Multi-agent RAG health system
-└── local-llm-deployments/    # Privacy-first offline AI tools
-```
-
----
-
-## `> connect`
-
-<div align="center">
-
-**Open to full-time opportunities as Agentic AI Engineer · LLM Engineer · AI Engineer**
-
-*MNCs · AI-first Startups · Remote*
-
-📩 **yashjadhav0304@gmail.com**
-
----
-
-*"The most powerful agent is the one sitting quietly on your laptop, waiting for a message."*
-
-</div>
+> 🤖 Email **yashjadhav0304@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/yash-jadhav-931931205/).
